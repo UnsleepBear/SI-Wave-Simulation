@@ -1,0 +1,6 @@
+{
+  "name": "WaveSI",
+  "description": "PCB 传输线时域可视化与 SI 快速估算工具（1D 无损 Branin/Bergeron 求解器）",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
